@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "autodarts",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "news": {
+      "1.2.1": {
+        "en": "Added `unreachable` state with role `indicator.maintenance.unreach` as inverse of `online` (fixes #117)",
+        "de": "Status `unerreichbar` mit Rolle `indicator.maintenance.unreach` als Umkehrung von `online` hinzugefügt (behebt #117)",
+        "ru": "Добавлено состояние «недоступно» с ролью `indicator.maintenance.unreach`, противоположной роли «онлайн» (исправлено #117)",
+        "pt": "Adicionado estado `inalcançável` com a função `indicator.maintenance.unreach` inversa à `online` (correções #117)",
+        "nl": "Staat `unreachable` toegevoegd met de rol `indicator.maintenance.unreach` als inverse van `online` (fixes #117)",
+        "fr": "Ajout de l'état « inaccessible » avec le rôle « indicator.maintenance.unreach » à l'inverse de « online » (fixes #117)",
+        "it": "Aggiunto lo stato «unreachable» con ruolo «indicator.maintenance.unreach» inverso a «online» (fix #117)",
+        "es": "Se ha añadido el estado «inalcanzable» con el rol «indicator.maintenance.unreach» a la inversa de «en línea» (fix #117)",
+        "pl": "Dodano stan `nieosiągalny` z rolą `indicator.mainance.unreach` jako odwrotność do `online` (poprawki #117)",
+        "uk": "Додано стан `недосяжний` з роллю `indicator.maintenance e.unreach` як обернене `online` (виправлено #117)",
+        "zh-cn": "添加了角色为 “indicator.maintenance.unreach” 的 “无法访问” 状态，该状态与 “在线” 相反（修复 #117）"
+      },
       "1.2.0": {
         "en": "Added `system.cams.calibrate` button to start auto camera calibration via local Board Manager API",
         "de": "Button `system.cams.calibrate` hinzugefügt, um die Kamera über die lokale Board Manager API zu kalibrieren",
@@ -80,19 +93,6 @@
         "pl": "Migrowane zasady projektu z GitHub Copilot do zasad kursora\nAktualizacja @ alcalzone / release- script do 5.2.1 (poprawki # 59)\nZastąpione proste setInterval () i setTimeout () z adapter- managed this.setInterval (), adapter.setTimeout () i odpowiadające im jasne metody (poprawki # 59)",
         "uk": "Миттєві правила проекту від GitHub Copilot до правил Cursor\nОновлено @alcalzone/видання до 5.2.1 (фікси #59)\nЗамінний plain setInterval() і setTimeout() з адаптером-managed this.setInterval(), адаптер.setTimeout() і відповідними чіткими методами (фікси #59)",
         "zh-cn": "从 GitHub 副驾驶到光标规则\n更新为 @alcalzone/释放-script 至 5.2.1(第59号附件)\n用适配器管理 . set Interval (), 适配器. set Timeout () 和相应的清晰方法 (fixes #59) 替换纯版设置 Interval () 和设置 Timeout ()"
-      },
-      "1.0.9": {
-        "en": "Adapter requires node.js >= 22 now\nUpdated @alcalzone/release-script und Plugins auf 5.2.0 aktualisiert (fixes #56)\nDowngraded @types/node auf ^22.0.0 heruntergestuft (fixes #56)",
-        "de": "Adapter benötigt node.js >= 22 jetzt\n@alcalzone/release-script und Plugins auf 5.2.0 aktualisiert (fixes #56)\nDowngraded @types/node auf ^22.0.0 heruntergestuft (fixes #56)",
-        "ru": "Адаптер требует node.js >= 22 сейчас\nОбновленный @alcalzone/release-script und Plugins auf 5.2.0 aktualisiert (фиксы #56)\nDowngraded @types/node auf ^22.0.0 heruntergestuft (фиксы #56)",
-        "pt": "Adaptador requer nod.js >= 22 agora\nAtualizado @ alcalzone/release-script und Plugins auf 5.2.0 aktualisiert (fixos #56)\nDowngraded @types/node auf ^22.0.0 heruntergestuft (fixes #56)",
-        "nl": "Voor de adapter zijn node.js < 22 nu nodig\nBijgewerkt @alcalzone/release-script und Plugins auf 5.2.0 aktualisiert (fixes #56)\nDowngraded @types/node auf ^22.0.0 heruntergestuft (fixes #56)",
-        "fr": "Adaptateur nécessite node.js >= 22 maintenant\nMise à jour @alcalzone/release-script und Plugins auf 5.2.0 aktualisiert (fixes #56)\nDégradé @types/node auf ^22.0.0 heruntergestuft (fixes #56)",
-        "it": "Adattatore richiede node.js >= 22 ora\nAggiornato @alcalzone/release-script und Plugins auf 5.2.0 aktualisiert (fissi #56)\n@types/node auf ^22.0.0 heruntergestuft (fixs #56)",
-        "es": "Adaptador requiere node.js ю= 22 ahora\nActualizado @alcalzone/release-script und Plugins auf 5.2.0 aktualisiert (fixes #56)\nDegradado @tipos/nodo auf ^22.0.0 heruntergestuft (fixes #56)",
-        "pl": "Adapter wymaga node.js > = 22\nAktualizacja @ alcalzone / release- script und Plugins auf 5.2.0 aktualisiert (poprawki # 56)\nSkrócony @ types / node auf ^ 22.0.0 heruntergestuft (poprawki # 56)",
-        "uk": "Адаптер вимагає node.js >= 22 тепер\nОновлено @alcalzone/видання плагінів auf 5.2.0 aktualisiert (фікси #56)\nDowngraded @types/node auf ^22.0.0 heruntergestuft (фікси #56)",
-        "zh-cn": "适配器需要节点.js 现在22\n更新的 @alcalzone/release-scripts und 插件 auf 5.2.0 aktualisiert (fixes #56)\n降级@ types/ node auf ^22.0.0 heruntergestuft (fixes #56)"
       }
     },
     "titleLang": {

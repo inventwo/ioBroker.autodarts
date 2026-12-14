@@ -1,4 +1,7 @@
 # Older changes
+## 1.0.11 (2026-06-10)
+- (skvarel) Added meta object types for adapter and instance namespace
+
 ## 1.0.10 (2026-06-05)
 - (skvarel) Migrated project rules from GitHub Copilot to Cursor rules
 - (skvarel) Updated @alcalzone/release-script to 5.2.1 (fixes #59)
