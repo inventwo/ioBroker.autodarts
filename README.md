@@ -50,6 +50,8 @@ Connects to Autodarts and exposes ioBroker states for home automation:
 - **`trigger.isMiss`**: Boolean flag that is true when the dart does not hit any valid scoring segment (pure miss, no score)
 
 ### Board Status
+- **`online`**: Board reachable (`indicator.reachable`, kept for compatibility)
+- **`unreachable`**: Board not reachable — logical inverse of `online` (`indicator.maintenance.unreach`, for typedetector / vis / iot)
 - **`status.boardStatus`**: Status indicator of board event (e.g. `"Stopped"`, `"Calibration finished"`, `"Started"`).
 - **`status.trafficLightColor`**: HEX color of current board status
 - **`status.trafficLightState`**: Status indicator
@@ -156,6 +158,12 @@ In **HELP & FAQ** you will find general information and help about the adapter a
 - This adapter is designed to work only with your own dartboard.
 
 ## Changelog
+<!--
+    ### **WORK IN PROGRESS**
+-->
+### **WORK IN PROGRESS**
+- (skvarel) Added `unreachable` state with role `indicator.maintenance.unreach` as inverse of `online` (fixes #117)
+
 ### 1.2.0 (2026-10-15)
 - (skvarel) Added `system.cams.calibrate` button to start auto camera calibration via local Board Manager API
 
