@@ -200,6 +200,17 @@
         "type": "meta.folder"
       },
       "native": {}
+    },
+    {
+      "_id": "info",
+      "type": "channel",
+      "common": {
+        "name": {
+          "en": "Information",
+          "de": "Information"
+        }
+      },
+      "native": {}
     }
   ]
 }

@@ -161,6 +161,9 @@ In **HELP & FAQ** you will find general information and help about the adapter a
 <!--
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Created missing `info` channel above `info.connection`
+
 ### 1.2.1 (2026-12-14)
 - (skvarel) Added `unreachable` state with role `indicator.maintenance.unreach` as inverse of `online` (fixes #117)
 
