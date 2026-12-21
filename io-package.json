@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "autodarts",
-    "version": "1.2.1",
+    "version": "1.3.0",
     "news": {
+      "1.3.0": {
+        "en": "Created missing `info` channel above `info.connection`",
+        "de": "Fehlendes „Info“ -Kanal über „info.connection“ erstellt",
+        "ru": "Создан отсутствующий канал `info` над `info.connection`",
+        "pt": "Criado o canal `info` ausente acima de `info.connection`",
+        "nl": "Ontbrekend `info'-kanaal aangemaakt boven `info.connection`",
+        "fr": "La chaîne « info » manquante a été créée au-dessus de « info.connection »",
+        "it": "Ha creato il canale «info» mancante sopra «info.connection»",
+        "es": "Creó el canal «info» que faltaba por encima de «info.connection»",
+        "pl": "Utworzono brakujący kanał `info` powyżej `info.connection`",
+        "uk": "Створено відсутній канал `info` над `info.connection`",
+        "zh-cn": "在 “info.connection” 上方创建了缺失的 “信息” 频道"
+      },
       "1.2.1": {
         "en": "Added `unreachable` state with role `indicator.maintenance.unreach` as inverse of `online` (fixes #117)",
         "de": "Status `unerreichbar` mit Rolle `indicator.maintenance.unreach` als Umkehrung von `online` hinzugefügt (behebt #117)",
@@ -80,19 +93,6 @@
         "pl": "Dodano typy metaobiektów dla adaptera i instancji przestrzeni nazw",
         "uk": "Додано типи об'єктів метаданих для перетворення та простору імен",
         "zh-cn": "添加适配器和实例命名空间的元对象类型"
-      },
-      "1.0.10": {
-        "en": "Migrated project rules from GitHub Copilot to Cursor rules\nUpdated @alcalzone/release-script to 5.2.1 (fixes #59)\nReplaced plain setInterval() and setTimeout() with adapter-managed this.setInterval(), adapter.setTimeout() and corresponding clear methods (fixes #59)",
-        "de": "Geförderte Projektregeln von GitHub Copilot zu Cursor-Regeln\nAktualisiertes @alcalzone/Release-script auf 5.2.1 (fixes #59)\nErsetztes Klar-SetInterval() und setTimeout() mit adapter-managed this.setInterval(), adapter.setTimeout() und entsprechenden klaren Methoden (fixes #59)",
-        "ru": "Миграционные правила проекта от GitHub Copilot до Cursor\nОбновленный @alcalzone/release-script до 5.2.1 (фиксы #59)\nЗаменить простой набор Interval() и setTimeout() адаптер-управляемым этим.setInterval(), adapter.setTimeout() и соответствующие четкие методы (фиксы #59)",
-        "pt": "Regras de projeto modificadas do Copiloto GitHub para as regras do Cursor\nAtualizado em @ alcalzone/release-script para 5.2.1 (fixos # 59)\nSubstituido set simplesInterval() e setTimeout() com adaptador gerenciado this.setInterval(), adaptator.setTimeout() e correspondentes métodos claros (fixes #59)",
-        "nl": "Migrated project regels van GitHub Copilot naar Cursor regels\nBijgewerkt @alcalzone/release-script naar 5.2.1 (fixeert #59)\nVervangen platte setInterval() en setTimeout() met adapter-beheerd this.setInterval(), adapter.setTimeout() en bijbehorende duidelijke methoden (fixes #59)",
-        "fr": "Règles de projet modifiées du copilote GitHub aux règles Cursor\nMise à jour @alcalzone/release-script au 5.2.1 (fixes #59)\nRemplacé ensemble simpleInterval() et setTimeout() avec adaptateur géré ceci.setInterval(), adaptateur.setTimeout() et méthodes claires correspondantes (fixes #59)",
-        "it": "Regole di progetto migrate da GitHub Copilot a regole Cursor\nAggiornato @alcalzone/release-script a 5.2.1 (fissi #59)\nSet normale sostituitoInterval() e setTimeout() con adattatore gestito questo.setInterval(), adapter.setTimeout() e corrispondenti metodi chiari (fissi #59)",
-        "es": "Migrated project rules from GitHub Copilot to Cursor rules\nActualizado @alcalzone/release-script a 5.2.1 (fijos #59)\nConfiguración plana reemplazadaInterval() y setTimeout() con adaptador gestionado este.setInterval(), adaptador.setTimeout() y métodos claros correspondientes (fixes #59)",
-        "pl": "Migrowane zasady projektu z GitHub Copilot do zasad kursora\nAktualizacja @ alcalzone / release- script do 5.2.1 (poprawki # 59)\nZastąpione proste setInterval () i setTimeout () z adapter- managed this.setInterval (), adapter.setTimeout () i odpowiadające im jasne metody (poprawki # 59)",
-        "uk": "Миттєві правила проекту від GitHub Copilot до правил Cursor\nОновлено @alcalzone/видання до 5.2.1 (фікси #59)\nЗамінний plain setInterval() і setTimeout() з адаптером-managed this.setInterval(), адаптер.setTimeout() і відповідними чіткими методами (фікси #59)",
-        "zh-cn": "从 GitHub 副驾驶到光标规则\n更新为 @alcalzone/释放-script 至 5.2.1(第59号附件)\n用适配器管理 . set Interval (), 适配器. set Timeout () 和相应的清晰方法 (fixes #59) 替换纯版设置 Interval () 和设置 Timeout ()"
       }
     },
     "titleLang": {

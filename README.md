@@ -161,7 +161,7 @@ In **HELP & FAQ** you will find general information and help about the adapter a
 <!--
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.3.0 (2026-12-21)
 - (skvarel) Created missing `info` channel above `info.connection`
 
 ### 1.2.1 (2026-12-14)
@@ -177,9 +177,6 @@ In **HELP & FAQ** you will find general information and help about the adapter a
 - (skvarel) Documented Autodarts v2 incompatibility for local throw detection
 - (skvarel) Added optional cloud connection mode for Autodarts v2 throw events
 - (skvarel) Documented how to find the Autodarts board ID for cloud / v2 setup
-
-### 1.0.12 (2026-06-28)
-- (skvarel) Fixed admin i18n labels flagged as untranslated by the repository checker (fixes #67)
 
 ## Older changes
 - [CHANGELOG_OLD.md](CHANGELOG_OLD.md)
