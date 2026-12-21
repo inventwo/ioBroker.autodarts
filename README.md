@@ -161,6 +161,9 @@ In **HELP & FAQ** you will find general information and help about the adapter a
 <!--
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Raised minimum js-controller dependency to 7.0.7
+
 ### 1.3.0 (2026-12-21)
 - (skvarel) Created missing `info` channel above `info.connection`
 
