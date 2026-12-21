@@ -1,4 +1,9 @@
 # Older changes
+## 1.1.0 (2026-09-26)
+- (skvarel) Documented Autodarts v2 incompatibility for local throw detection
+- (skvarel) Added optional cloud connection mode for Autodarts v2 throw events
+- (skvarel) Documented how to find the Autodarts board ID for cloud / v2 setup
+
 ## 1.0.12 (2026-06-28)
 - (skvarel) Fixed admin i18n labels flagged as untranslated by the repository checker (fixes #67)
 

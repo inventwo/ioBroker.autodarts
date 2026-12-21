@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "autodarts",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "news": {
+      "1.3.1": {
+        "en": "Raised minimum js-controller dependency to 7.0.7",
+        "de": "Minimale JS-Controller-Abhängigkeit auf 7.0.7 erhöht",
+        "ru": "Минимальная зависимость js-контроллера повышена до 7.0.7",
+        "pt": "Aumentou a dependência mínima do js-controller para 7.0.7",
+        "nl": "Minimale afhankelijkheid van js-controllers verhoogd naar 7.0.7",
+        "fr": "Dépendance minimale à JS-Controller portée à 7.0.7",
+        "it": "Dipendenza minima da js-controller a 7.0.7",
+        "es": "Aumentó la dependencia mínima del controlador js a 7.0.7",
+        "pl": "Zwiększono minimalną zależność kontrolera js do 7.0.7",
+        "uk": "Підвищена мінімальна залежність js-контролера до 7.0.7",
+        "zh-cn": "将最低 js-controller 依赖关系提高到 7.0."
+      },
       "1.3.0": {
         "en": "Created missing `info` channel above `info.connection`",
         "de": "Fehlendes „Info“ -Kanal über „info.connection“ erstellt",
@@ -80,19 +93,6 @@
         "pl": "Naprawiono etykiety admin i18n oznaczone jako nieprzetłumaczone przez sprawdzacz repozytorium (poprawki # 67)",
         "uk": "Виправлені теги admin i18n позначені як untranslated by repository checker (фікси #67)",
         "zh-cn": "被寄存器检查器标为未翻译的固定管理员 i18n 标签( zixes # 67)"
-      },
-      "1.0.11": {
-        "en": "Added meta object types for adapter and instance namespace",
-        "de": "Meta-Objekttypen für Adapter und Instanz-Namespace hinzugefügt",
-        "ru": "Добавлены типы метаобъектов для адаптера и пространства имен экземпляров",
-        "pt": "Tipos de meta- objecto adicionados para o espaço de nomes do adaptador e da instância",
-        "nl": "Toegevoegd meta-objecttypes voor adapter en instance namespace",
-        "fr": "Ajout de types d'objets méta pour l'adaptateur et l'espace de noms d'instance",
-        "it": "Aggiunti i tipi di meta oggetto per adattatore e namespace di istanza",
-        "es": "Se agregaron tipos de objetos meta para el adaptador y el espacio de nombres de instancia",
-        "pl": "Dodano typy metaobiektów dla adaptera i instancji przestrzeni nazw",
-        "uk": "Додано типи об'єктів метаданих для перетворення та простору імен",
-        "zh-cn": "添加适配器和实例命名空间的元对象类型"
       }
     },
     "titleLang": {

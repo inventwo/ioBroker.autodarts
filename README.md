@@ -161,7 +161,7 @@ In **HELP & FAQ** you will find general information and help about the adapter a
 <!--
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.3.1 (2026-12-21)
 - (skvarel) Raised minimum js-controller dependency to 7.0.7
 
 ### 1.3.0 (2026-12-21)
@@ -175,11 +175,6 @@ In **HELP & FAQ** you will find general information and help about the adapter a
 
 ### 1.1.1 (2026-10-03)
 - (skvarel) Listed cloudPassword in protectedNative and replaced plain setTimeout in tools pulse helper (fixes #94)
-
-### 1.1.0 (2026-09-26)
-- (skvarel) Documented Autodarts v2 incompatibility for local throw detection
-- (skvarel) Added optional cloud connection mode for Autodarts v2 throw events
-- (skvarel) Documented how to find the Autodarts board ID for cloud / v2 setup
 
 ## Older changes
 - [CHANGELOG_OLD.md](CHANGELOG_OLD.md)
