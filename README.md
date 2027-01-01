@@ -161,7 +161,7 @@ In **HELP & FAQ** you will find general information and help about the adapter a
 <!--
     ### **WORK IN PROGRESS**
 -->
-### 1.3.2 (2027-01-01)
+### **WORK IN PROGRESS**
 - (skvarel) Modified: Copyright year
 
 ### 1.3.1 (2026-12-21)
