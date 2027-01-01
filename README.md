@@ -161,6 +161,9 @@ In **HELP & FAQ** you will find general information and help about the adapter a
 <!--
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Modified: Copyright year
+
 ### 1.3.1 (2026-12-21)
 - (skvarel) Raised minimum js-controller dependency to 7.0.7
 
@@ -182,7 +185,7 @@ In **HELP & FAQ** you will find general information and help about the adapter a
 ## License
 MIT License
 
-Copyright (c) 2026-2027 skvarel <sk@inventwo.com>
+Copyright (c) 2027 skvarel <sk@inventwo.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
