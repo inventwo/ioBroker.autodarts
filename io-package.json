@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "autodarts",
-    "version": "1.3.1",
+    "version": "1.3.2",
     "news": {
+      "1.3.2": {
+        "en": "Modified: Copyright year",
+        "de": "Geändert: Copyright-Jahr",
+        "ru": "Изменено: год авторского права",
+        "pt": "Alterado: Ano do copyright",
+        "nl": "Gewijzigd: Jaar van het auteursrecht",
+        "fr": "Modifié : Année du copyright",
+        "it": "Modificato: Copyright",
+        "es": "Modificado: año de copyright",
+        "pl": "Zmodyfikowany: Rok praw autorskich",
+        "uk": "Змінено: Рік авторського права",
+        "zh-cn": "已修改：版权年份"
+      },
       "1.3.1": {
         "en": "Raised minimum js-controller dependency to 7.0.7",
         "de": "Minimale JS-Controller-Abhängigkeit auf 7.0.7 erhöht",
@@ -80,19 +93,6 @@
         "pl": "Udokumentowana niezgodność Autodarts v2 do wykrywania lokalnego rzutu\nDodano opcjonalny tryb połączenia w chmurze dla zdarzeń rzucania Autodarts v2\nUdokumentowano sposób odnalezienia identyfikatora płyty Autodarts dla konfiguracji chmurowa/v2",
         "uk": "Задокументована несумісність Autodarts v2 для локального виявлення кидання\nДодано додатковий режим хмарного підключення для подій кидання Autodarts v2\nДокументовано, як знайти ідентифікатор плати Autodarts для налаштування хмари/v2",
         "zh-cn": "记录了 Autodarts v2 与本地投掷检测不兼容\n为 Autodarts v2 投掷事件添加了可选的云连接模式\n记录了如何查找 cloud/v2 设置的 Autodarts 主板 ID"
-      },
-      "1.0.12": {
-        "en": "Fixed admin i18n labels flagged as untranslated by the repository checker (fixes #67)",
-        "de": "Fixed admin i18n labels gekennzeichnet als nicht übersetzt durch den Repository Checker (fixes #67)",
-        "ru": "Фиксированные ярлыки admin i18n, помеченные как нетранслируемые проверкой хранилища (фиксы #67)",
-        "pt": "Rótulos de administração i18n corrigidos marcados como não traduzidos pelo verificador de repositório (fixos #67)",
-        "nl": "Vaste admin i18n labels gemarkeerd als niet vertaald door de repository checker (fixes #67)",
-        "fr": "Correction des étiquettes d'administration i18n marquées comme non traduites par le vérificateur du dépôt (fixes #67)",
-        "it": "Etichette admin i18n fissate come non tradotte dal repository checker (fissi #67)",
-        "es": "Etiquetas de administración fija i18n marcadas como no traducidas por el verificador de repositorio (fixes #67)",
-        "pl": "Naprawiono etykiety admin i18n oznaczone jako nieprzetłumaczone przez sprawdzacz repozytorium (poprawki # 67)",
-        "uk": "Виправлені теги admin i18n позначені як untranslated by repository checker (фікси #67)",
-        "zh-cn": "被寄存器检查器标为未翻译的固定管理员 i18n 标签( zixes # 67)"
       }
     },
     "titleLang": {
