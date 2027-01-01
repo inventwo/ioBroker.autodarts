@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "autodarts",
-    "version": "1.3.2",
+    "version": "1.3.3",
     "news": {
+      "1.3.3": {
+        "en": "Modified: Copyright year",
+        "de": "Geändert: Copyright-Jahr",
+        "ru": "Изменено: год авторского права",
+        "pt": "Alterado: Ano do copyright",
+        "nl": "Gewijzigd: Jaar van het auteursrecht",
+        "fr": "Modifié : Année du copyright",
+        "it": "Modificato: Copyright",
+        "es": "Modificado: año de copyright",
+        "pl": "Zmodyfikowany: Rok praw autorskich",
+        "uk": "Змінено: Рік авторського права",
+        "zh-cn": "已修改：版权年份"
+      },
       "1.3.1": {
         "en": "Raised minimum js-controller dependency to 7.0.7",
         "de": "Minimale JS-Controller-Abhängigkeit auf 7.0.7 erhöht",
