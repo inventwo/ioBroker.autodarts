@@ -57,7 +57,7 @@ Documentation must reflect the actual admin UI and runtime behavior.
 Official ioBroker test actions (see `.github/workflows/test-and-release.yml`):
 
 - `ioBroker/testing-action-check@v1` — lint + package check (**lint-first**)
-- `ioBroker/testing-action-adapter@v1` — adapter tests (Node 22.x, 24.x; ubuntu/windows/macos)
+- `ioBroker/testing-action-adapter@v1` — adapter tests (Node 22.x, 24.x, 26.x; ubuntu/windows)
 - `ioBroker/testing-action-deploy@v1` — npm deploy on version tags (OIDC, when enabled)
 
 Job order: `check-and-lint` (no deps) → `adapter-tests`.
